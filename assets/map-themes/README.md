@@ -1,6 +1,6 @@
 # Chacras del Chillón / Cantera de Carabayllo
 
-Production bitmap maps, preserving Walter's approved illustrated concepts.
+Production bitmap maps, preserving wzodiac's approved illustrated concepts.
 The background and source terrain were generated previously with built-in
 image_gen; exact generation prompts remain in prompts.json. No new AI art was
 used for the gameplay conversion.

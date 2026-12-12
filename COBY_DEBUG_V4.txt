@@ -44,7 +44,7 @@ Next planned feature:
 ==================================================
 2. COBY_GITHUB_DEBUGGING ACTION
 ==================================================
-When Walter asks for a Coby Debug:
+When wzodiac asks for a Coby Debug:
 1. Read latest commits in BOTH repos.
 2. Read highest progress/debug/TODO versions.
 3. Inspect current source for mechanics, turn flow, multiplayer, UI, renderer, state boundaries and historical regression classes.
@@ -59,7 +59,7 @@ When Walter asks for a Coby Debug:
 8. Re-check CI after code changes.
 9. Re-review connected systems after fixes.
 10. Add all unprovable visual/temporal/game-feel items to a NEW TODO version.
-11. Never mark manual QA complete without Walter testing it on PC.
+11. Never mark manual QA complete without wzodiac testing it on PC.
 12. Phase gate result must state BOTH automated and manual status.
 
 Result labels:
@@ -74,7 +74,7 @@ Intentional.
 - 2 players host 40%, other 60%
 - 3 players host 20%, others 40/40
 - larger rooms follow current weighted formula
-Do not normalize unless Walter explicitly changes rule.
+Do not normalize unless wzodiac explicitly changes rule.
 
 DESKTOP/WEB TARGET:
 Mobile/touch gameplay is out of scope.

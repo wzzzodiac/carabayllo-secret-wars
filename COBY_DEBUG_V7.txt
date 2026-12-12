@@ -195,7 +195,7 @@ Avoid broad refactor solely for cleanliness before manual play unless a confirme
 10. NEXT RESUME POINT
 ==================================================
 Code-only gate is currently clear enough to continue development.
-Manual QA remains accumulated and must be performed when Walter reaches PC.
+Manual QA remains accumulated and must be performed when wzodiac reaches PC.
 
 Before final balance/release claims:
 1. run TODO V7 manually.

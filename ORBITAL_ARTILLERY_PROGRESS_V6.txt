@@ -123,7 +123,7 @@ ORBITAL_ARTILLERY_TODOLIST_V6.txt
 
 NEXT WORK
 1. Continue code-only work only where it does not require game feel judgment.
-2. When Walter reaches PC, run TODO V6 point-by-point.
+2. When wzodiac reaches PC, run TODO V6 point-by-point.
 3. Fix reproduced issues and perform Coby Debug.
 4. Only after gameplay observations, do final pickup/weapon balancing.
 5. Broad desktop QA/polish.

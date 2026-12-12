@@ -112,3 +112,16 @@
 .party-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .party-actions[hidden] { display: none; }
 .party-actions button { min-height: 40px; font-size: 12px; }
+
+/* Live and final match statistics. */
+.match-stats-scroll { overflow:auto; }
+.match-stats-table { width:100%;border-collapse:collapse;font:700 12px ui-monospace,monospace; }
+.match-stats-head { text-align:left;opacity:.7; }
+.match-stats-row { border-top:1px solid rgba(140,180,255,.14); }
+.match-stats-player { padding:8px 8px 8px 0; }
+.match-stats-feed { margin-top:12px; }
+.match-stats-event { padding:5px 0;border-top:1px solid rgba(140,180,255,.1);font:700 11px ui-monospace,monospace;opacity:.86; }
+.match-stats-empty { opacity:.6;padding-top:6px; }
+.match-stats-overview { display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap; }
+.match-stats-summary { margin-top:5px;opacity:.7;font:700 11px ui-monospace,monospace; }
+.match-stats-actions { display:flex;gap:8px;flex-wrap:wrap; }

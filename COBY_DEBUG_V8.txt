@@ -172,7 +172,7 @@ CODE-ONLY GATE: PASS.
 MANUAL QA/BALANCE GATE: PENDING.
 
 APROBADO PARA AVANZAR from code perspective.
-Do not claim manual Phase 6E balance validation until Walter actually plays it.
+Do not claim manual Phase 6E balance validation until wzodiac actually plays it.
 
 ==================================================
 9. NEXT RESUME POINT

@@ -3,11 +3,11 @@ Date: 2026-08-28
 Supersedes for current use: ORBITAL_ARTILLERY_TODOLIST_V2.txt
 
 RULES:
-- This file is for things Walter must verify manually in front of the PC/browser, plus clearly separated future development items.
+- This file is for things wzodiac must verify manually in front of the PC/browser, plus clearly separated future development items.
 - If static review cannot prove a visual/temporal/real-browser behavior, put it here.
 - Do NOT call something a confirmed bug until reproduced or proven from code.
 - Desktop/web is the product target. Mobile/touch gameplay is OUT OF SCOPE.
-- Do not mark an item complete unless Walter actually tests it.
+- Do not mark an item complete unless wzodiac actually tests it.
 
 ==================================================
 A. AIR STRIKE — PRIORITY MANUAL QA
@@ -114,7 +114,7 @@ STARTER / SPAWNS
 [ ] Team turn order alternates A/B when possible.
 
 DESIGN NOTE:
-Weighted starter is intentional. Do NOT change host weighting unless Walter explicitly changes the rule.
+Weighted starter is intentional. Do NOT change host weighting unless wzodiac explicitly changes the rule.
 
 AFK
 [ ] Vote unavailable before 20 s remaining.

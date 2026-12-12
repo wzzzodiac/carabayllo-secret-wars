@@ -315,7 +315,7 @@ Examples:
 - 2 players: host 40%, other 60%
 - 3 players: host 20%, others 40/40
 General implementation uses hostWeight=0.4/(n-1), with remaining probability shared by non-hosts.
-Do not "fix" this unless Walter changes the design.
+Do not "fix" this unless wzodiac changes the design.
 
 2. DESKTOP/WEB TARGET.
 No mobile/touch gameplay release is planned. Responsive CSS may exist, but mobile controls are not roadmap requirements.
@@ -379,7 +379,7 @@ Standard project debug procedure:
 6. Run/check CI and regression state.
 7. Re-review after changes.
 8. Anything that needs seeing/playing goes to highest-version manual TODO.
-9. Never mark manual QA complete without Walter actually testing it.
+9. Never mark manual QA complete without wzodiac actually testing it.
 10. Advance phase only when no consistent detectable failure remains and CI is green; manual QA status must be stated separately.
 
 ==================================================
@@ -388,7 +388,7 @@ CURRENT EXACT RESUME POINT
 Current code phase: 6C.2.
 Air Strike mechanical + renderer implementation exists.
 No currently accepted consistent mechanical bug is known from closed phases.
-Critical Air Strike/browser/multiplayer checks remain manual because Walter is not currently at the PC.
+Critical Air Strike/browser/multiplayer checks remain manual because wzodiac is not currently at the PC.
 Next feature after appropriate current QA/debug gate: Phase 6D — Nuke Laser.
 After Nuke: pickup rebalance + large PC QA session.
 

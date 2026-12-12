@@ -1,7 +1,7 @@
 ORBITAL ARTILLERY — MANUAL CHECK / TODO LIST — VERSION 2
 Created: 2026-08-28
 Supersedes for current use: ORBITAL_ARTILLERY_TODOLIST_V1.txt
-Purpose: ONLY things Walter must verify manually in front of the PC/browser, plus clearly separated future development items.
+Purpose: ONLY things wzodiac must verify manually in front of the PC/browser, plus clearly separated future development items.
 
 RULE:
 - If static code review cannot prove whether a visual/gameplay behavior feels or renders correctly, put it here as MANUAL CHECK.
@@ -95,7 +95,7 @@ C. MULTIPLAYER / TURN FLOW — MANUAL CHECKS
 [ ] Voter disconnect recalculates eligibility/majority correctly.
 
 DESIGN NOTE — NOT A BUG:
-The host has intentionally lower probability of starting the match. Do not "fix" starting-player weighting unless Walter explicitly changes this design decision.
+The host has intentionally lower probability of starting the match. Do not "fix" starting-player weighting unless wzodiac explicitly changes this design decision.
 
 ==================================================
 D. TERRAIN / MAPS — MANUAL CHECKS

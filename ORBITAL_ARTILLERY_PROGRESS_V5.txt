@@ -148,7 +148,7 @@ It carries previous Air Strike/general accumulated QA plus a dedicated Nuke bloc
 ==================================================
 NEXT WORK
 ==================================================
-When Walter is back at the PC:
+When wzodiac is back at the PC:
 1. Run critical Air Strike checks.
 2. Run Nuke Laser manual checks.
 3. Run selected regression/multiplayer/AFK/camera checks.

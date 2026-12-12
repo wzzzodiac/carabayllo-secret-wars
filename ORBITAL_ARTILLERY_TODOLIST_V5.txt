@@ -4,7 +4,7 @@ Supersedes for current use: ORBITAL_ARTILLERY_TODOLIST_V4.txt
 
 RULES:
 - Manual/visual/temporal/browser behavior is checked here.
-- Do not mark complete without Walter actually testing it on PC.
+- Do not mark complete without wzodiac actually testing it on PC.
 - Do not call a visual suspicion a confirmed bug until reproduced or proven from source.
 - Desktop/web is the product target. Mobile/touch gameplay is out of scope.
 

@@ -3,7 +3,7 @@ Date: 2026-08-28
 Supersedes for current use: ORBITAL_ARTILLERY_TODOLIST_V3.txt
 
 RULES:
-- Manual/visual/temporal/browser behavior stays here until Walter tests it on PC.
+- Manual/visual/temporal/browser behavior stays here until wzodiac tests it on PC.
 - Do not mark manual QA complete from static review or CI.
 - Confirmed code bugs belong in debug/fix work, not here as assumptions.
 - Desktop/web is the product target. Mobile/touch gameplay is out of scope.

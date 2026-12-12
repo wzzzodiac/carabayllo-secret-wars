@@ -63,7 +63,7 @@ Unless an intentional anti-host starting handicap was explicitly designed, this 
 Recommended fix before/with next gameplay pass:
 Choose one ID uniformly from turnOrder, e.g. random index, unless a deliberate weighted starter rule is desired.
 
-Manual decision needed from Walter:
+Manual decision needed from wzodiac:
 - Should every player have exactly equal chance to start?
 Recommended answer: YES.
 

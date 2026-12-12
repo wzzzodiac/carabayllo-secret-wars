@@ -178,7 +178,7 @@ Starter weighting — intentional design:
 - 2 players: host 40%, other 60%
 - 3 players: host 20%, others 40/40
 - larger rooms follow current weighted formula
-Do not change unless Walter explicitly changes design.
+Do not change unless wzodiac explicitly changes design.
 
 Physical spawn order:
 - randomized independently from join order.

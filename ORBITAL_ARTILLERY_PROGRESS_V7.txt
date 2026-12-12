@@ -190,7 +190,7 @@ NEXT WORK
 The code-only gate is open.
 Manual QA gate remains pending.
 
-When Walter reaches the PC:
+When wzodiac reaches the PC:
 1. Run critical Nuke tests, including exact camera/beam alignment and void-jump fall timing.
 2. Run Air Strike critical checks.
 3. Run free-movement and spectator-aim two-client checks.

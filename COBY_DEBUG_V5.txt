@@ -24,7 +24,7 @@ Current expected canonical snapshots after this development pass:
 ==================================================
 Phase 6D — Nuke Laser implemented in source.
 Manual PC QA is NOT complete.
-Do not describe Phase 6D as visually/gameplay-validated until Walter tests it.
+Do not describe Phase 6D as visually/gameplay-validated until wzodiac tests it.
 
 ==================================================
 2. PHASE 6D FILE MAP
@@ -135,7 +135,7 @@ Highest Nuke-specific risks:
 ==================================================
 7. COBY_GITHUB_DEBUGGING PROCEDURE
 ==================================================
-When Walter asks for coby_debug:
+When wzodiac asks for coby_debug:
 1. Read latest commits in BOTH repos.
 2. Read highest progress/debug/TODO versions.
 3. Inspect current source for mechanics, turns, multiplayer, UI, renderer and boundaries.
@@ -148,7 +148,7 @@ When Walter asks for coby_debug:
 6. Fix confirmed bugs when requested/appropriate.
 7. Re-run/re-check CI after writes.
 8. Put unprovable visual/temporal/game-feel checks in a NEW TODO version.
-9. Never mark manual QA complete without Walter testing it.
+9. Never mark manual QA complete without wzodiac testing it.
 10. Never call a phase fully QA-closed based only on CI.
 
 ==================================================
@@ -182,7 +182,7 @@ Continue checking for:
 Code implementation through Phase 6D exists.
 Backend tests/CI: green at last reviewed 6D gameplay commit.
 Frontend syntax CI and Pages: green at last reviewed 6D gameplay commit.
-Manual QA for Air Strike + Nuke + accumulated regressions remains pending until Walter is at PC.
+Manual QA for Air Strike + Nuke + accumulated regressions remains pending until wzodiac is at PC.
 
 After manual QA/debug:
 - fix reproduced issues
