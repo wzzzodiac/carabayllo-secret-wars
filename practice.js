@@ -60,7 +60,7 @@ async function start(){
   $('practiceWeapon').addEventListener('change',()=>{equip();$('practiceWeapon').blur();canvas.focus();},{signal:abort.signal});
   for(const id of ['practiceAngle','practicePower'])$(id).addEventListener('input',()=>loop.act('set_aim',{angle:Number($('practiceAngle').value),power:Number($('practicePower').value)}),{signal:abort.signal});
   document.addEventListener('visibilitychange',()=>loop?.stop(),{signal:abort.signal});
-  ui(session.getState());say('Ready.');canvas.focus();
+  ui(session.getState());canvas.focus();
  }catch(error){say('Could not load · '+error.message);close();}
 }
 window.addEventListener('pagehide',close,{once:true});
