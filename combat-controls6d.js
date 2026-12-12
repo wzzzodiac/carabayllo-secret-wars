@@ -17,16 +17,16 @@ export function initCombatControls(gameCanvas) {
     if (q?.weaponType === 'nuke' && turnState) {
       const now = Date.now();
       if (now < (q.targetLockedAt ?? q.impactAt ?? 0)) {
-        turnState.textContent = 'NUKE DESIGNATOR IN FLIGHT';
+        turnState.textContent = 'DESIGNATOR IN FLIGHT';
       } else if (now < (q.beamAt ?? 0)) {
-        turnState.textContent = `NUKE LASER CHARGING // ${Math.max(0, ((q.beamAt-now)/1000)).toFixed(1)}s`;
+        turnState.textContent = `CHARGING · ${Math.max(0, ((q.beamAt-now)/1000)).toFixed(1)}s`;
       } else if (now <= (q.beamUntil ?? 0)) {
-        turnState.textContent = 'NUKE LASER // WORLD-ENDER FIRING';
+        turnState.textContent = 'LASER ACTIVE';
       } else {
-        turnState.textContent = 'NUKE AFTERGLOW // TERRAIN COLLAPSE';
+        turnState.textContent = 'TERRAIN COLLAPSE';
       }
     } else if(turnState && room.status==='started' && !myTurn && !q){
-      turnState.textContent='SPECTATING // LIVE AIM VISIBLE';
+      turnState.textContent='SPECTATING';
     }
 
     for(const cell of panel.querySelectorAll('.info-grid > div')){
@@ -38,8 +38,8 @@ export function initCombatControls(gameCanvas) {
       const text=line.querySelector('span')?.textContent??'';
       const value=line.querySelector('strong');
       if(!value)continue;
-      if(text.includes('move'))value.textContent=physics&&me?.airborne?'AIR CONTROL':'FREE MAP';
-      if(text.includes('jump'))value.textContent=physics?'PHYSICS // LAND TO REJUMP':'FREE // ~0.5s';
+      if(text.includes('move'))value.textContent=physics&&me?.airborne?'AIR CONTROL':'FREE';
+      if(text.includes('jump'))value.textContent=physics?'LAND TO JUMP':'~0.5s';
       if(physics&&me?.airborne&&text.includes('fire'))value.textContent='LAND FIRST';
     }
 

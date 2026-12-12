@@ -9,12 +9,12 @@
 <div class="panel-top"><span class="panel-label">PRACTICE</span><span id="practiceStatus" role="status">Loading</span></div>
 <div class="practice-hp"><span>YOU <strong id="playerHp">100</strong></span><span>TARGET <strong id="dummyHp">100</strong></span></div>
 <div id="practiceAppearance" aria-label="Your character"></div>
-<label class="field" for="practiceWeapon"><span>LOADOUT <small>L reload</small></span><select id="practiceWeapon"><option value="basic">Basic</option><option value="heavy">Heavy Bomb</option><option value="triple">Triple Shot</option><option value="cluster">Cluster Bomb</option><option value="airstrike">Air Strike</option><option value="nuke">Nuke Laser</option><option value="shield">Shield</option><option value="heal">Heal +20</option></select></label>
+<label class="field" for="practiceWeapon"><span>LOADOUT</span><select id="practiceWeapon"><option value="basic">Basic</option><option value="heavy">Heavy Bomb</option><option value="triple">Triple Shot</option><option value="cluster">Cluster Bomb</option><option value="airstrike">Air Strike</option><option value="nuke">Nuke Laser</option><option value="shield">Shield</option><option value="heal">Heal +20</option></select></label>
 <div class="equipped"><span class="panel-label">EQUIPPED</span><canvas id="equippedIcon" width="48" height="48" aria-hidden="true"></canvas><strong id="equippedWeapon">Basic</strong></div>
 <div id="inventoryInfo" class="inventory" aria-label="Inventory slots">1 Basic · 2 — · 3 —</div>
 <label class="field" for="practiceAngle"><span>ANGLE <output id="angleValue">5°</output></span><input id="practiceAngle" type="range" min="5" max="85" step="1" value="5"></label>
 <label class="field" for="practicePower"><span>POWER <output id="powerValue">10%</output></span><input id="practicePower" type="range" min="10" max="100" step="1" value="10"></label>
-<div class="controls" aria-label="Keyboard controls"><p>Move <kbd>A D</kbd> · Jump <kbd>Space</kbd></p><p>Angle <kbd>W S</kbd> · Power <kbd>Q E</kbd></p><p>Fire <kbd>F</kbd> <span id="fireHint">hold / release</span></p><p>Slots <kbd>1 2 3</kbd> · Loadout <kbd>L</kbd></p><p class="utility-keys"><kbd>R</kbd> arena · <kbd>T</kbd> target · <kbd>G</kbd> recover · <kbd>M</kbd> sound</p></div>
+<div class="controls" aria-label="Keyboard controls"><p>Move <kbd>A D</kbd> · Jump <kbd>Space</kbd></p><p>Angle <kbd>W S</kbd> · Power <kbd>Q E</kbd></p><p>Fire <kbd>F</kbd> <span id="fireHint">hold / release</span></p><p>Slots <kbd>1 2 3</kbd> · Reload <kbd>L</kbd></p><p class="utility-keys">Reset <kbd>R</kbd> arena · <kbd>T</kbd> target · Recover <kbd>G</kbd> · Sound <kbd>M</kbd></p></div>
 </aside></section>
-<footer class="practice-footer"><p id="practiceMessage" role="status">Loading…</p><span>PC · KEYBOARD + MOUSE</span></footer>
+<footer class="practice-footer"><p id="practiceMessage" role="status"></p></footer>
 </main><script type="module" src="practice.js?v=english-release-20261025"></script></body></html>

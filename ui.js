@@ -50,7 +50,7 @@ export function createUI() {
     roomStatus.textContent = room?.status === 'countdown' ? 'STARTING' : room?.status === 'started' ? 'LIVE' : room?.status === 'finished' ? 'FINISHED' : hasPlayers ? 'LOBBY' : 'NO ROOM';
 
     if (!room?.players?.length) {
-      playerList.innerHTML = '<div class="empty-room">Create or join a room.</div>';
+      playerList.innerHTML = '<div class="empty-room">No players yet.</div>';
       roomControls.hidden = true;
       arenaOverlay.hidden = false;
       return;
@@ -101,7 +101,7 @@ export function createUI() {
       lobbyHint.textContent = result?.draw ? 'Draw.' : result?.type === 'team' ? `Team ${result.winnerTeam} wins.` : `${result?.winnerName ?? 'Player'} wins.`;
     } else {
       lobbyHint.textContent = room.players.length < 2 ? 'Waiting for players.'
-        : readyToStart ? (me.isHost ? 'All ready. Start when you like.' : 'Waiting for host.')
+        : readyToStart ? (me.isHost ? 'All ready. Press Start.' : 'Waiting for the host.')
         : room.mode === 'team' && !['A', 'B'].every(team => room.players.some(player => player.team === team)) ? 'Both teams need a player.'
         : 'Ready up.';
     }
@@ -110,7 +110,7 @@ export function createUI() {
   function setServerStatus(value) {
     const state = value === 'CONNECTED' ? 'connected' : value === 'CONNECTING' ? 'connecting' : value.includes('ON DEMAND') ? 'idle' : 'offline';
     serverStatus.dataset.state = state;
-    serverStatus.textContent = {connected: 'Connected', connecting: 'Connecting…', idle: 'On demand', offline: 'Offline'}[state];
+    serverStatus.textContent = {connected: 'Connected', connecting: 'Connecting…', idle: 'Idle', offline: 'Offline'}[state];
   }
 
   return Object.freeze({ playerName, roomCode, createRoomButton, joinRoomButton, readyButton, teamAButton, teamBButton, teamModeButton, survivalModeButton, startGameButton, returnToLobbyButton, leavePartyButton, setServerStatus, setMessage: value => { actionMessage.textContent = value; }, setBusy, renderRoom });
